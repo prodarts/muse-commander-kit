@@ -1,6 +1,6 @@
 ---
 name: commander-setup
-description: Muse を司令塔にする指揮系統（人間が指揮、Muse が司令塔、Claude Code / Codex が部下）を、使う人の環境に構築するスキル。SOUL・AGENTS・裁定台帳の設置から、実行機の配線、派遣の型、検証までを順に進める。「司令塔キットを入れて」「同じ構成を作って」と頼まれたら使う。
+description: Muse を司令塔にする指揮系統（人間が指揮、Muse が司令塔、Claude Code / Codex / Gemini が部下）を、使う人の環境に構築するスキル。SOUL・AGENTS・裁定台帳の設置から、実行機の配線、派遣の型、検証までを順に進める。「司令塔キットを入れて」「同じ構成を作って」と頼まれたら使う。
 ---
 
 # 司令塔セットアップ
